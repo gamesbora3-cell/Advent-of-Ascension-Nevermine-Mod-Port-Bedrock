@@ -6,3 +6,7 @@ Original Mod: Advent of Ascension (Nevermine)
 Original Developers: Tslat / Scimiguy
 Unofficial Bedrock Port: Bora Şirin 
 Original Mod: CurseForge – Advent of Ascension
+About This Port
+This is an unofficial Bedrock Edition port of Advent of Ascension (Nevermine), focusing on models, items, and bosses.
+Due to Minecraft Bedrock Edition's technical limitations, custom dimensions and custom user interfaces (GUIs) are not included.
+This is a partial port, not a complete recreation of the original Java Edition mod.
