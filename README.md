@@ -4,5 +4,5 @@ An unofficial port of Advent of Ascension (Nevermine) from Minecraft Java Editio
 Credits & Disclaimer
 Original Mod: Advent of Ascension (Nevermine)
 Original Developers: Tslat / Scimiguy
-Unofficial Bedrock Port: Bora Games
+Unofficial Bedrock Port: Bora Şirin 
 Original Mod: CurseForge – Advent of Ascension
